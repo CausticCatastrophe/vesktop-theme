@@ -319,8 +319,8 @@
     "BLUE_NEW_34": "#00b0f4"
   },
   "background": {
-    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile-deer.jpg",
+    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile-frost.jpg",
     "blur": 0,
-    "alpha": 1
+    "alpha": 0.4
   }
 }
