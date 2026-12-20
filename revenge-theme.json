@@ -29,7 +29,7 @@
     "BACKGROUND_MODIFIER_HOVER": ["#5f3cc833"],
     "BACKGROUND_MODIFIER_SELECTED": ["#5f3cc866"],
     "BACKGROUND_MODIFIER_ACCENT": ["#ffffff1a"],
-    "CHAT_BACKGROUND": ["#000000a6"],
+    "CHAT_BACKGROUND": ["#00000099"],
     "CHAT_INPUT_CONTAINER_BACKGROUND": ["#000000b3"],
     "CARD_PRIMARY_BG": ["#00000066"],
     "CARD_SECONDARY_BG": ["#00000099"],
@@ -73,6 +73,6 @@
   "background": {
     "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile.jpg",
     "blur": 0,
-    "alpha": 0.4
+    "alpha": 1
   }
 }
