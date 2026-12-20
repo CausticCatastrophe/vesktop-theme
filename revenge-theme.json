@@ -70,10 +70,10 @@
       "#000000cc"
     ],
     "BACKGROUND_BASE_LOW": [
-      "#000000b3",
-      "#000000b3",
-      "#000000b3",
-      "#000000b3"
+      "#0b0718ad",
+      "#0b0718ad",
+      "#0b0718ad",
+      "#0b0718ad"
     ],
     "BACKGROUND_SURFACE_HIGH": [
       "#00000080",
@@ -319,8 +319,8 @@
     "BLUE_NEW_34": "#00b0f4"
   },
   "background": {
-    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile-purple2.jpg",
+    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile-deer.jpg",
     "blur": 0,
-    "alpha": 0.35
+    "alpha": 1
   }
 }
