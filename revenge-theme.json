@@ -71,8 +71,8 @@
     "BLUE_NEW_55": "#33c4ff"
   },
   "background": {
-    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile.jpg",
+    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile-deer.jpg",
     "blur": 0,
-    "alpha": 1
+    "alpha": 0.35
   }
 }
