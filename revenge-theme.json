@@ -57,8 +57,18 @@
     "BRAND_600": "#46299a",
     "BRAND_360": "#7d5fd8",
     "PLUM_19": "#00000000",
+    "BLUE_300": "#33c4ff",
+    "BLUE_330": "#33c4ff",
     "BLUE_345": "#33c4ff",
-    "BLUE_330": "#33c4ff"
+    "BLUE_360": "#33c4ff",
+    "BLUE_400": "#33c4ff",
+    "BLUE_430": "#33c4ff",
+    "BLUE_460": "#33c4ff",
+    "BLUE_500": "#33c4ff",
+    "BLUE_NEW_43": "#33c4ff",
+    "BLUE_NEW_45": "#33c4ff",
+    "BLUE_NEW_50": "#33c4ff",
+    "BLUE_NEW_55": "#33c4ff"
   },
   "background": {
     "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile.jpg",
