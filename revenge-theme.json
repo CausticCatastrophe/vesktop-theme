@@ -1,0 +1,48 @@
+{
+  "name": "Frosted Glass (mobile)",
+  "description": "Mobile port of the Vesktop Frosted Glass setup: purple tint, translucent panels over the wallpaper.",
+  "authors": [{ "name": "Caustic", "id": "0" }],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#00000099"],
+    "BACKGROUND_SECONDARY": ["#000000cc"],
+    "BACKGROUND_SECONDARY_ALT": ["#000000b3"],
+    "BACKGROUND_TERTIARY": ["#00000033"],
+    "BACKGROUND_FLOATING": ["#140c28e6"],
+    "BACKGROUND_NESTED_FLOATING": ["#140c28e6"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#00000099"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#000000cc"],
+    "BACKGROUND_MODIFIER_HOVER": ["#5f3cc833"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#5f3cc866"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#ffffff1a"],
+    "CHAT_BACKGROUND": ["#00000099"],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": ["#00000066"],
+    "CARD_PRIMARY_BG": ["#00000066"],
+    "CARD_SECONDARY_BG": ["#00000099"],
+    "MODAL_BACKGROUND": ["#140c28e6"],
+    "HEADER_PRIMARY": ["#ffffff"],
+    "HEADER_SECONDARY": ["#ddddddcc"],
+    "TEXT_NORMAL": ["#eeeeee"],
+    "TEXT_MUTED": ["#ddddddA4"],
+    "TEXT_LINK": ["#00b0f4"],
+    "CHANNELS_DEFAULT": ["#dddddda4"],
+    "INTERACTIVE_NORMAL": ["#dddddd"],
+    "INTERACTIVE_MUTED": ["#dddddd53"],
+    "INTERACTIVE_HOVER": ["#ffffff"],
+    "INTERACTIVE_ACTIVE": ["#ffffff"],
+    "SCROLLBAR_THIN_THUMB": ["#ffffff65"],
+    "SCROLLBAR_AUTO_THUMB": ["#ffffff65"]
+  },
+  "rawColors": {
+    "BRAND_500": "#5f3cc8",
+    "BRAND_560": "#5232b0",
+    "BRAND_600": "#46299a",
+    "BRAND_360": "#7d5fd8",
+    "PLUM_19": "#00000000"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-2560.jpg",
+    "blur": 5,
+    "alpha": 1
+  }
+}
