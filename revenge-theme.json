@@ -9,53 +9,11 @@
   ],
   "spec": 2,
   "semanticColors": {
-    "BACKGROUND_PRIMARY": [
-      "#00000066",
-      "#00000066",
-      "#00000066",
-      "#00000066"
-    ],
-    "BACKGROUND_SECONDARY": [
-      "#000000cc",
-      "#000000cc",
-      "#000000cc",
-      "#000000cc"
-    ],
     "BACKGROUND_SECONDARY_ALT": [
       "#00000080",
       "#00000080",
       "#00000080",
       "#00000080"
-    ],
-    "BACKGROUND_TERTIARY": [
-      "#00000033",
-      "#00000033",
-      "#00000033",
-      "#00000033"
-    ],
-    "BACKGROUND_FLOATING": [
-      "#140c28e6",
-      "#140c28e6",
-      "#140c28e6",
-      "#140c28e6"
-    ],
-    "BACKGROUND_NESTED_FLOATING": [
-      "#140c28e6",
-      "#140c28e6",
-      "#140c28e6",
-      "#140c28e6"
-    ],
-    "BACKGROUND_MOBILE_PRIMARY": [
-      "#00000099",
-      "#00000099",
-      "#00000099",
-      "#00000099"
-    ],
-    "BACKGROUND_MOBILE_SECONDARY": [
-      "#000000cc",
-      "#000000cc",
-      "#000000cc",
-      "#000000cc"
     ],
     "BACKGROUND_BASE_LOWEST": [
       "#00000033",
@@ -81,41 +39,11 @@
       "#00000080",
       "#00000080"
     ],
-    "BACKGROUND_SURFACE_HIGHER": [
-      "#00000099",
-      "#00000099",
-      "#00000099",
-      "#00000099"
-    ],
     "BACKGROUND_SURFACE_HIGHEST": [
       "#000000b3",
       "#000000b3",
       "#000000b3",
       "#000000b3"
-    ],
-    "BG_BASE_PRIMARY": [
-      "#00000099",
-      "#00000099",
-      "#00000099",
-      "#00000099"
-    ],
-    "BG_BASE_SECONDARY": [
-      "#000000cc",
-      "#000000cc",
-      "#000000cc",
-      "#000000cc"
-    ],
-    "BG_BASE_TERTIARY": [
-      "#00000033",
-      "#00000033",
-      "#00000033",
-      "#00000033"
-    ],
-    "BG_SURFACE_OVERLAY": [
-      "#140c28e6",
-      "#140c28e6",
-      "#140c28e6",
-      "#140c28e6"
     ],
     "BG_SURFACE_RAISED": [
       "#00000080",
@@ -123,59 +51,11 @@
       "#00000080",
       "#00000080"
     ],
-    "HOME_BACKGROUND": [
-      "#00000099",
-      "#00000099",
-      "#00000099",
-      "#00000099"
-    ],
     "EMBED_BACKGROUND": [
       "#00000080",
       "#00000080",
       "#00000080",
       "#00000080"
-    ],
-    "BACKGROUND_MESSAGE_HOVER": [
-      "#5f3cc822",
-      "#5f3cc822",
-      "#5f3cc822",
-      "#5f3cc822"
-    ],
-    "BACKGROUND_MODIFIER_HOVER": [
-      "#5f3cc833",
-      "#5f3cc833",
-      "#5f3cc833",
-      "#5f3cc833"
-    ],
-    "BACKGROUND_MODIFIER_SELECTED": [
-      "#5f3cc866",
-      "#5f3cc866",
-      "#5f3cc866",
-      "#5f3cc866"
-    ],
-    "BACKGROUND_MODIFIER_ACCENT": [
-      "#ffffff1a",
-      "#ffffff1a",
-      "#ffffff1a",
-      "#ffffff1a"
-    ],
-    "CHAT_BACKGROUND": [
-      "#0b0718ad",
-      "#0b0718ad",
-      "#0b0718ad",
-      "#0b0718ad"
-    ],
-    "CHAT_INPUT_CONTAINER_BACKGROUND": [
-      "#000000b3",
-      "#000000b3",
-      "#000000b3",
-      "#000000b3"
-    ],
-    "CARD_PRIMARY_BG": [
-      "#00000066",
-      "#00000066",
-      "#00000066",
-      "#00000066"
     ],
     "CARD_SECONDARY_BG": [
       "#00000099",
@@ -189,25 +69,7 @@
       "#140c28e6",
       "#140c28e6"
     ],
-    "HEADER_PRIMARY": [
-      "#ffffff",
-      "#ffffff",
-      "#ffffff",
-      "#ffffff"
-    ],
-    "HEADER_SECONDARY": [
-      "#ddddddcc",
-      "#ddddddcc",
-      "#ddddddcc",
-      "#ddddddcc"
-    ],
     "MOBILE_TEXT_HEADING_PRIMARY": [
-      "#ffffff",
-      "#ffffff",
-      "#ffffff",
-      "#ffffff"
-    ],
-    "TEXT_NORMAL": [
       "#ffffff",
       "#ffffff",
       "#ffffff",
@@ -225,18 +87,6 @@
       "#00b0f4",
       "#00b0f4"
     ],
-    "TEXT_LINK_LOW_SATURATION": [
-      "#00b0f4",
-      "#00b0f4",
-      "#00b0f4",
-      "#00b0f4"
-    ],
-    "MOBILE_TEXT_LINK": [
-      "#00b0f4",
-      "#00b0f4",
-      "#00b0f4",
-      "#00b0f4"
-    ],
     "TEXT_BRAND": [
       "#00b0f4",
       "#00b0f4",
@@ -249,41 +99,11 @@
       "#dddddda4",
       "#dddddda4"
     ],
-    "INTERACTIVE_NORMAL": [
-      "#dddddd",
-      "#dddddd",
-      "#dddddd",
-      "#dddddd"
-    ],
     "INTERACTIVE_MUTED": [
       "#dddddd53",
       "#dddddd53",
       "#dddddd53",
       "#dddddd53"
-    ],
-    "INTERACTIVE_HOVER": [
-      "#ffffff",
-      "#ffffff",
-      "#ffffff",
-      "#ffffff"
-    ],
-    "INTERACTIVE_ACTIVE": [
-      "#ffffff",
-      "#ffffff",
-      "#ffffff",
-      "#ffffff"
-    ],
-    "SCROLLBAR_THIN_THUMB": [
-      "#ffffff65",
-      "#ffffff65",
-      "#ffffff65",
-      "#ffffff65"
-    ],
-    "SCROLLBAR_AUTO_THUMB": [
-      "#ffffff65",
-      "#ffffff65",
-      "#ffffff65",
-      "#ffffff65"
     ],
     "CHAT_INPUT_BACKGROUND": [
       "#000000b3",
