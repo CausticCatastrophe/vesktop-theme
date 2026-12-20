@@ -61,8 +61,8 @@
     "BLUE_330": "#33c4ff"
   },
   "background": {
-    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-2560.jpg",
-    "blur": 15,
+    "url": "https://raw.githubusercontent.com/CausticCatastrophe/vesktop-theme/main/assets/background-mobile.jpg",
+    "blur": 0,
     "alpha": 0.4
   }
 }
