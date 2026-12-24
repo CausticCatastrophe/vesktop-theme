@@ -122,6 +122,11 @@
   display: none !important;
 }
 
+/* Hide the promoted quest bar above the user panel */
+#app-mount [data-testid="quest-bar-container"] {
+  display: none !important;
+}
+
 /* Blank the Quests page (/quest-home): hide header, tabs, orbs and tiles */
 #app-mount [class*="container_ZTJWQo"] > * {
   display: none !important;
